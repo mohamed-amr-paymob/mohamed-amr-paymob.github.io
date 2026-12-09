@@ -321,6 +321,11 @@ body { background: var(--ds-page); }
 .pp-note { margin: 0 0 8px; font-size: 12px; line-height: 1.7; color: var(--pp-muted); max-width: 78ch; }
 .pp-note a { color: var(--pp-blue); }
 .pp-note-en { direction: ltr; text-align: left; }
+/* footer block: tidy alignment, clear divider, phone never splits */
+.pp-footer .pp-note { margin: 0; text-align: start; }
+.pp-footer .pp-note-alt { text-align: end; }
+.pp-footer .pp-note + .pp-note { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--pp-line); }
+.pp-note bdi { white-space: nowrap; }
 
 @media (min-width: 768px) {
     .pp-hero { margin: -36px -36px 0; padding: 40px 36px 56px; }
