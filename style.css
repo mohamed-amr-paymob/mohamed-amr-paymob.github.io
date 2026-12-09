@@ -325,7 +325,8 @@ body { background: var(--ds-page); }
 .pp-footer .pp-note { margin: 0; text-align: start; }
 .pp-footer .pp-note-alt { text-align: end; }
 .pp-footer .pp-note + .pp-note { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--pp-line); }
-.pp-note bdi { white-space: nowrap; }
+/* every phone number stays on one line, in both directions */
+bdi { white-space: nowrap; }
 
 @media (min-width: 768px) {
     .pp-hero { margin: -36px -36px 0; padding: 40px 36px 56px; }
