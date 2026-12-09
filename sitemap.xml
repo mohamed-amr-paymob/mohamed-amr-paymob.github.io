@@ -18,19 +18,91 @@
   </url>
   <url>
     <loc>https://mohamed-amr-paymob.github.io/qr-payments/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mohamed-amr-paymob.github.io/qr-payments/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohamed-amr-paymob.github.io/en/qr-payments/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohamed-amr-paymob.github.io/qr-payments/"/>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mohamed-amr-paymob.github.io/payment-links/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mohamed-amr-paymob.github.io/payment-links/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohamed-amr-paymob.github.io/en/payment-links/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohamed-amr-paymob.github.io/payment-links/"/>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mohamed-amr-paymob.github.io/online-payments/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mohamed-amr-paymob.github.io/online-payments/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohamed-amr-paymob.github.io/en/online-payments/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohamed-amr-paymob.github.io/online-payments/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mohamed-amr-paymob.github.io/en/qr-payments/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mohamed-amr-paymob.github.io/qr-payments/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohamed-amr-paymob.github.io/en/qr-payments/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohamed-amr-paymob.github.io/qr-payments/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mohamed-amr-paymob.github.io/en/payment-links/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mohamed-amr-paymob.github.io/payment-links/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohamed-amr-paymob.github.io/en/payment-links/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohamed-amr-paymob.github.io/payment-links/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mohamed-amr-paymob.github.io/en/online-payments/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mohamed-amr-paymob.github.io/online-payments/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohamed-amr-paymob.github.io/en/online-payments/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohamed-amr-paymob.github.io/online-payments/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mohamed-amr-paymob.github.io/open-account/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mohamed-amr-paymob.github.io/fees/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mohamed-amr-paymob.github.io/partners/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mohamed-amr-paymob.github.io/installments/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mohamed-amr-paymob.github.io/saudi-gateway/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mohamed-amr-paymob.github.io/support/</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
