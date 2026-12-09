@@ -181,6 +181,7 @@ body { background: var(--ds-page); }
 .pp-pay-item img.pp-pl-applepay { height: 19px; }
 .pp-pay-item img.pp-pl-tabby { height: 19px; }
 .pp-pay-item img.pp-pl-tamara { height: 13px; }
+.pp-pay-item img.pp-pl-amex { height: 20px; }
 
 @media (min-width: 768px) {
     .pp-pay { margin-top: 20px; gap: 7px; }
