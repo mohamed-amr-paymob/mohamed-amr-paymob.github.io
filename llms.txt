@@ -72,6 +72,7 @@ This is Mohamed Amr's personal page. It is not Paymob's official website or supp
 - الدفع الإلكتروني للمتاجر: https://mohamed-amr-paymob.github.io/online-payments/
 - فتح حساب باي موب في السعودية: https://mohamed-amr-paymob.github.io/open-account/
 - رسوم باي موب وكيف تُحسب: https://mohamed-amr-paymob.github.io/fees/
+- باي موب السعودية — إيه هي ومين تكلم وإزاي تبدأ: https://mohamed-amr-paymob.github.io/paymob-saudi/
 - برنامج شركاء باي موب: https://mohamed-amr-paymob.github.io/partners/
 - التقسيط عبر باي موب: تابي وتمارا: https://mohamed-amr-paymob.github.io/installments/
 - بوابة دفع سعودية: https://mohamed-amr-paymob.github.io/saudi-gateway/
