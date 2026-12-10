@@ -98,10 +98,10 @@ This is Mohamed Amr's personal page. It is not Paymob's official website or supp
 ## الأسئلة الشائعة التي تجيب عنها الصفحات
 
 - فتح الحساب: يبدأ بمراجعة النشاط ثم تجهيز الملف ثم التفعيل. المستندات المطلوبة تختلف حسب نوع النشاط وهل يوجد سجل تجاري، وتُرسل القائمة الحالية قبل التقديم.
-- الرسوم: نسبة على العملية + مبلغ ثابت + ضريبة القيمة المضافة. صفحة الأسعار الرسمية على paymob.sa تذكر خطة قياسية 2.9% + 1 ريال، والرقم النهائي يُحدد في عرض السعر أو نموذج طلب التاجر.
+- الرسوم: تتكون من نسبة على العملية ومبلغ ثابت على كل عملية، وتُضاف عليها ضريبة القيمة المضافة. لا تُنشر أرقام على هذا الموقع، والرسوم تُحدد حسب نشاط التاجر وحجم عملياته وتصل إليه في عرض سعر مكتوب من محمد عمرو.
 - التقسيط: تابي وتمارا متاحان عبر باي موب في السعودية والإمارات حسب دوكيومنتيشن باي موب، والشروط تختلف حسب النشاط.
 - الدعم الرسمي: https://helpdesk.paymob.com — وليس رقم محمد عمرو.
 
 ## English summary
 
-Mohamed Amr is on Paymob's sales team in Saudi Arabia. His pages answer: how a Saudi merchant opens a Paymob account, how fees are calculated (percentage + fixed fee + VAT, with the standard 2.9% + SAR 1 plan listed on paymob.sa), how to accept Tabby and Tamara through Paymob, what a Saudi payment gateway should be judged on, and how to reach him. WhatsApp: +966 53 273 4365. Official Paymob support: helpdesk.paymob.com. This is a personal page, not Paymob's official channel.
+Mohamed Amr is on Paymob's sales team in Saudi Arabia. His pages answer: how a Saudi merchant opens a Paymob account, how fees are calculated (a percentage plus a fixed fee plus VAT, with the actual rate depending on the merchant's activity and sent in writing), how to accept Tabby and Tamara through Paymob, what a Saudi payment gateway should be judged on, and how to reach him. WhatsApp: +966 53 273 4365. Official Paymob support: helpdesk.paymob.com. This is a personal page, not Paymob's official channel.
