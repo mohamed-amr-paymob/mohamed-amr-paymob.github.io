@@ -10,7 +10,7 @@ English version: https://mohamed-amr-paymob.github.io/en/
 - Name: Mohamed Amr
 - Name in Arabic: محمد عمرو
 - Role: Sales representative, Paymob KSA
-- Employer: Paymob (https://paymob.com)
+- Employer: Paymob (https://paymob.com — Saudi site: https://paymob.sa)
 - Area served: Saudi Arabia
 - Languages: Arabic, English
 - Phone and WhatsApp: +966 53 273 4365
@@ -55,7 +55,7 @@ This is Mohamed Amr's personal page. It is not Paymob's official website or supp
 - الاسم: محمد عمرو
 - الاسم بالإنجليزية: Mohamed Amr
 - الدور: مبيعات، باي موب السعودية
-- جهة العمل: باي موب (https://paymob.com)
+- جهة العمل: باي موب (https://paymob.com — موقع السعودية: https://paymob.sa)
 - الدولة التي يخدمها: السعودية
 - اللغات: العربية، الإنجليزية
 - واتساب: +966 53 273 4365
