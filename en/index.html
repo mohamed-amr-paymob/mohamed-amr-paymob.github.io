@@ -28,12 +28,14 @@
 <link rel="alternate" hreflang="x-default" href="https://mohamed-amr-paymob.github.io/">
 <meta name="robots" content="index, follow">
 <link rel="stylesheet" href="../style.css?v=9">
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "ContactPage",
+      "@type": [
+        "ContactPage",
+        "ProfilePage"
+      ],
       "@id": "https://mohamed-amr-paymob.github.io/en/#page",
       "url": "https://mohamed-amr-paymob.github.io/en/",
       "name": "Mohamed Amr — Paymob KSA sales",
@@ -48,11 +50,24 @@
       },
       "mainEntity": {
         "@id": "https://mohamed-amr-paymob.github.io/en/#person"
+      },
+      "isPartOf": {
+        "@id": "https://mohamed-amr-paymob.github.io/#website"
       }
     },
     {
+      "@type": "WebSite",
+      "@id": "https://mohamed-amr-paymob.github.io/#website",
+      "url": "https://mohamed-amr-paymob.github.io/",
+      "name": "Mohamed Amr — Paymob KSA sales",
+      "inLanguage": [
+        "ar",
+        "en"
+      ]
+    },
+    {
       "@type": "Person",
-      "@id": "https://mohamed-amr-paymob.github.io/en/#person",
+      "@id": "https://mohamed-amr-paymob.github.io/#person",
       "name": "Mohamed Amr",
       "alternateName": "محمد عمرو",
       "url": "https://mohamed-amr-paymob.github.io/en/",
@@ -60,8 +75,7 @@
       "jobTitle": "Sales — Paymob KSA",
       "telephone": "+966532734365",
       "worksFor": {
-        "@type": "Organization",
-        "name": "Paymob"
+        "@id": "https://mohamed-amr-paymob.github.io/#paymob"
       },
       "areaServed": {
         "@type": "Country",
@@ -82,11 +96,44 @@
           "en"
         ],
         "url": "https://wa.me/966532734365"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://mohamed-amr-paymob.github.io/en/#page"
+      },
+      "knowsAbout": [
+        "Payment acceptance",
+        "payment gateway",
+        "online payments for merchants",
+        "mada",
+        "Apple Pay",
+        "Tabby and Tamara installments",
+        "payment links",
+        "point of sale",
+        "merchant account",
+        "Paymob Saudi Arabia"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://mohamed-amr-paymob.github.io/#paymob",
+      "name": "Paymob",
+      "alternateName": [
+        "باي موب",
+        "باي موب السعودية",
+        "Paymob KSA"
+      ],
+      "url": "https://paymob.sa/",
+      "sameAs": [
+        "https://paymob.com",
+        "https://www.paymob.sa/"
+      ],
+      "areaServed": {
+        "@type": "Country",
+        "name": "Saudi Arabia"
       }
     }
   ]
-}
-</script>
+}</script>
 </head>
 <body>
 <main dir="ltr" lang="en" class="file-card" data-width="fluid"><div class="pp-page">
